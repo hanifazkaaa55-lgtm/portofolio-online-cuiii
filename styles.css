@@ -119,6 +119,94 @@ nav .nav-links a.active {
   background: #38bdf8;
   color: #000000;
 }
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Skills Section */
+#skills {
+    padding: 96px 24px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+#skills h2 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.divider {
+    width: 128px;
+    height: 4px;
+    background-color: white;
+    margin: 0 auto 64px;
+}
+
+/* Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Card */
+.skill-card {
+    background-color: #030712;
+    padding: 32px;
+    border-radius: 20px;
+    border: 1px solid #1f2937;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+    border-color: white;
+    box-shadow: 0 25px 50px rgba(255, 255, 255, 0.05);
+}
+
+.icon {
+    font-size: 60px;
+    margin-bottom: 16px;
+    transition: transform 0.5s ease;
+}
+
+.skill-card:hover .icon {
+    transform: rotate(12deg);
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #skills h2 {
+        font-size: 36px;
+    }
+}
+
 
 
 
@@ -194,7 +282,7 @@ nav .nav-links a.active {
 .social-icons a {
   text-decoration: none;
   font-weight: 600;
-  font-size: 14px;
+  font-size: 24px;
   color: #020202;
   background: #2aade6;
   padding: 10px 16px;
